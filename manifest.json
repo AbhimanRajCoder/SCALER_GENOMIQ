@@ -1,0 +1,11 @@
+{
+  "name": "GenomIQ — Scientific Discovery RL Platform",
+  "short_name": "GenomIQ",
+  "description": "Reinforcement Learning platform for scientific discovery in genomics.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "orientation": "any",
+  "scope": "/"
+}
